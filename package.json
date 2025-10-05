@@ -1,0 +1,24 @@
+{
+  "name": "maxtube",
+  "version": "1.0.0",
+  "description": "Premium YouTube video discovery platform with cinematic UI",
+  "main": "index.html",
+  "scripts": {
+    "dev": "vercel dev",
+    "build": "echo 'Static site - no build needed'",
+    "deploy": "vercel --prod"
+  },
+  "keywords": [
+    "youtube",
+    "video",
+    "streaming",
+    "discovery",
+    "react",
+    "tailwindcss"
+  ],
+  "author": "MaxTube Team",
+  "license": "MIT",
+  "devDependencies": {
+    "@vercel/node": "^3.0.0"
+  }
+}
